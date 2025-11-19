@@ -1,0 +1,569 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mi Portfolio</title>
+    <link href="./css/bootstrap.min.css" rel="stylesheet" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css"
+    />
+    <link rel="stylesheet" href="./css/styles.css" />
+    <link rel="stylesheet" href="./js/bootstrap.bundle.min.js" />
+  </head>
+  <body>
+    <nav class="navbar navbar-expand-lg navbar-custom">
+      <div class="container">
+        <a class="navbar-brand text-white fw-bold" href="#">Mathias Torasso</a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div
+          class="collapse navbar-collapse justify-content-end"
+          id="navbarNav"
+        >
+          <ul class="navbar-nav">
+            <li class="nav-item">
+              <a class="nav-link text-white" href="#portfolio">PORTFOLIO</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link text-white" href="#sobre-mi">SOBRE MÍ</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link text-white" href="#contacto">CONTACTO</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <section
+      class="hero-section text-center text-white d-flex align-items-center"
+    >
+      <div class="container">
+        <div class="profile-img-container portfolio-img-wrapper">
+          <img src="./img/MiPerfil.jpg" alt="Mi Foto" />
+        </div>
+        <h1 class="display-4 fw-bold mb-3">Mathias Torasso</h1>
+        <div class="star-divider my-3">
+          <div class="divider-line"></div>
+          <div class="star-icon">★</div>
+          <div class="divider-line"></div>
+        </div>
+        <p class="lead">Maquetador Web - Ilustrador - Autodidacta</p>
+      </div>
+    </section>
+
+    <section id="portfolio" class="py-5">
+      <div class="container">
+        <h2 class="text-center fw-bold mb-2">PORTFOLIO</h2>
+        <div class="star-divider dark my-4">
+          <div class="divider-line"></div>
+          <div class="star-icon">★</div>
+          <div class="divider-line"></div>
+        </div>
+
+        <div class="row g-4 mt-4">
+          <!-- ITEM 1: LEMON PIE -->
+          <div class="col-md-6 col-lg-4">
+            <div
+              class="portfolio-item"
+              data-bs-toggle="modal"
+              data-bs-target="#modal1"
+            >
+              <div class="portfolio-img-wrapper">
+                <img
+                  src="./img/lemon-pie.jpeg"
+                  alt="Lemon Pie"
+                  class="img-fluid"
+                />
+                <div class="portfolio-overlay">
+                  <i class="fas fa-plus fa-3x"></i>
+                </div>
+              </div>
+              <h5 class="text-center mt-3 fw-bold">Lemon Pie</h5>
+            </div>
+          </div>
+
+          <!-- ITEM 2: CV BATMAN -->
+          <div class="col-md-6 col-lg-4">
+            <div
+              class="portfolio-item"
+              data-bs-toggle="modal"
+              data-bs-target="#modal2"
+            >
+              <div class="portfolio-img-wrapper">
+                <img
+                  src="./img/CVBatman.png"
+                  alt="CV Batman"
+                  class="img-fluid"
+                />
+                <div class="portfolio-overlay">
+                  <i class="fas fa-plus fa-3x"></i>
+                </div>
+              </div>
+              <h5 class="text-center mt-3 fw-bold">CV Batman</h5>
+            </div>
+          </div>
+
+          <!-- ITEM 3: SÚPERS -->
+          <div class="col-md-6 col-lg-4">
+            <div
+              class="portfolio-item"
+              data-bs-toggle="modal"
+              data-bs-target="#modal3"
+            >
+              <div class="portfolio-img-wrapper">
+                <img src="./img/super.png" alt="Súpers" class="img-fluid" />
+                <div class="portfolio-overlay">
+                  <i class="fas fa-plus fa-3x"></i>
+                </div>
+              </div>
+              <h5 class="text-center mt-3 fw-bold">Súpers</h5>
+            </div>
+          </div>
+
+          <!-- ITEM 4: PET SHOP -->
+          <div class="col-md-6 col-lg-4">
+            <div
+              class="portfolio-item"
+              data-bs-toggle="modal"
+              data-bs-target="#modal4"
+            >
+              <div class="portfolio-img-wrapper">
+                <img
+                  src="./img/petshop.jpeg"
+                  alt="Pet Shop"
+                  class="img-fluid"
+                />
+                <div class="portfolio-overlay">
+                  <i class="fas fa-plus fa-3x"></i>
+                </div>
+              </div>
+              <h5 class="text-center mt-3 fw-bold">Pet Shop</h5>
+            </div>
+          </div>
+
+          <!-- ITEM 5: PIZZERÍA -->
+          <div class="col-md-6 col-lg-4">
+            <div
+              class="portfolio-item"
+              data-bs-toggle="modal"
+              data-bs-target="#modal5"
+            >
+              <div class="portfolio-img-wrapper">
+                <img src="./img/piza.jpeg" alt="Pizzería" class="img-fluid" />
+                <div class="portfolio-overlay">
+                  <i class="fas fa-plus fa-3x"></i>
+                </div>
+              </div>
+              <h5 class="text-center mt-3 fw-bold">Pizzería</h5>
+            </div>
+          </div>
+
+          <!-- ITEM 6: GAME SHOP -->
+          <div class="col-md-6 col-lg-4">
+            <div
+              class="portfolio-item"
+              data-bs-toggle="modal"
+              data-bs-target="#modal6"
+            >
+              <div class="portfolio-img-wrapper">
+                <img
+                  src="./img/gameshop.jpeg"
+                  alt="Game Shop"
+                  class="img-fluid"
+                />
+                <div class="portfolio-overlay">
+                  <i class="fas fa-plus fa-3x"></i>
+                </div>
+              </div>
+              <h5 class="text-center mt-3 fw-bold">Game Shop</h5>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SOBRE MÍ SECTION -->
+    <section id="sobre-mi" class="py-5 sobre-mi-section text-white">
+      <div class="container">
+        <h2 class="text-center fw-bold mb-2">SOBRE MÍ</h2>
+        <div class="star-divider my-4">
+          <div class="divider-line"></div>
+          <div class="star-icon">★</div>
+          <div class="divider-line"></div>
+        </div>
+
+        <div class="row mt-5">
+          <div class="col-md-6 mb-4 texto-auxiliar">
+            <p>
+              Lorem ipsum dolor sit amet consectetur adipisicing elit. Quasi
+              quam qui quis excepturi officia obcaecati odio consectetur minus
+              repellat perferendis laborum quod dolore porro, praesentium
+              numquam nihil repudiandae doloribus voluptatem.
+            </p>
+          </div>
+          <div class="col-md-6 mb-4 texto-auxiliar">
+            <p>
+              Lorem ipsum dolor sit amet consectetur adipisicing elit. Quasi
+              quam qui quis excepturi officia obcaecati odio consectetur minus
+              repellat perferendis laborum quod dolore porro, praesentium
+              numquam nihil repudiandae doloribus voluptatem.
+            </p>
+          </div>
+        </div>
+
+        <div class="text-center mt-4">
+          <button class="btn btn-outline-light btn-lg descarga-boton">
+            <i class="fas fa-download me-2"></i>Descargar CV
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACTO SECTION -->
+    <section id="contacto" class="py-5">
+      <div class="container">
+        <h2 class="text-center fw-bold mb-2">CONTÁCTAME</h2>
+        <div class="star-divider dark my-4">
+          <div class="divider-line"></div>
+          <div class="star-icon">★</div>
+          <div class="divider-line"></div>
+        </div>
+
+        <div class="row justify-content-center mt-5">
+          <div class="col-md-8 col-lg-6">
+            <form>
+              <div class="mb-4">
+                <input
+                  type="text"
+                  class="form-control form-control-lg"
+                  placeholder="Nombre Completo"
+                />
+              </div>
+              <div class="mb-4">
+                <input
+                  type="email"
+                  class="form-control form-control-lg"
+                  placeholder="Email"
+                />
+              </div>
+              <div class="mb-4">
+                <input
+                  type="tel"
+                  class="form-control form-control-lg"
+                  placeholder="Número de Teléfono"
+                />
+              </div>
+              <div class="mb-4">
+                <textarea
+                  class="form-control form-control-lg"
+                  rows="5"
+                  placeholder="Mensaje"
+                ></textarea>
+              </div>
+              <div class="text-center">
+                <button type="submit" class="btn btn-primary btn-lg px-5">
+                  Enviar
+                </button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer-section text-white py-5">
+      <div class="container">
+        <div class="row text-center">
+          <div class="col-md-4 mb-4">
+            <h5 class="mb-3">MI LUGAR</h5>
+            <p class="mb-1">Calle Gral. Pico n°163</p>
+            <p>Ciudad Santa Rosa, La Pampa</p>
+          </div>
+          <div class="col-12 col-md-4 mb-4 mb-md-0 text-center">
+            <h4 class="fw-bold mb-3 text-center">SIGAMOS CONECTADOS</h4>
+
+            <div class="d-flex justify-content-center gap-3 redes-sociales">
+              <a
+                href="https://www.facebook.com/profile.php?id=100009084077977&locale=es_LA"
+                class="icono-red"
+              >
+                <i class="fa-brands fa-facebook-f"></i>
+              </a>
+              <a
+                href="https://www.instagram.com/tora.mathi5_"
+                class="icono-red"
+              >
+                <i class="fa-brands fa-instagram"></i>
+              </a>
+              <a
+                href="https://www.linkedin.com/in/mathias-torasso-15616b39a"
+                class="icono-red"
+              >
+                <i class="fa-brands fa-linkedin-in"></i>
+              </a>
+              <a href="https://github.com/ElMatuu05" class="icono-red">
+                <i class="fa-brands fa-github"></i>
+              </a>
+            </div>
+          </div>
+          <div class="col-md-4 mb-4 text-center">
+            <h5 class="mb-3">SOBRE MÍ</h5>
+            <p class="text-center">
+              Soy una persona creativa con un gran gusto por la programación y
+              los videojuegos, soy muy sociable y estoy dispuesto siempre a
+              aprender
+            </p>
+          </div>
+        </div>
+        <div class="text-center mt-4 pt-4 border-top border-secondary">
+          <p class="mb-0">Copyright © MI SITIO 2025</p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- MODALES PARA PORTFOLIO -->
+
+    <!-- Modal 1: Lemon Pie -->
+    <div class="modal fade" id="modal1" tabindex="-1">
+      <div class="modal-dialog modal-lg modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-header border-0">
+            <button
+              type="button"
+              class="btn-close"
+              data-bs-dismiss="modal"
+            ></button>
+          </div>
+          <div class="modal-body text-center">
+            <h3 class="fw-bold mb-2">LEMON PIE</h3>
+            <div class="star-divider dark my-3">
+              <div class="divider-line"></div>
+              <div class="star-icon">★</div>
+              <div class="divider-line"></div>
+            </div>
+            <img
+              src="./img/lemon-pie.jpeg"
+              alt="Lemon Pie"
+              class="img-fluid mb-4"
+            />
+            <p class="text-muted">
+              Lorem ipsum dolor sit amet consectetur adipisicing elit. Mollum
+              dolore suscipit nihil vero modi soluta nostrum ipsam facere
+              aperiam voluptatum dolor quam.
+            </p>
+            <button class="btn btn-primary">
+              <a
+                href="https://elmatuu05.github.io/Clase-5-Lemon-Pie/"
+                class="text-decoration-none"
+                ><i class="fas fa-times me-2"></i>Visitar Sitio</a
+              >
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Modal 2: CV Batman -->
+    <div class="modal fade" id="modal2" tabindex="-1">
+      <div class="modal-dialog modal-lg modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-header border-0">
+            <button
+              type="button"
+              class="btn-close"
+              data-bs-dismiss="modal"
+            ></button>
+          </div>
+          <div class="modal-body text-center">
+            <h3 class="fw-bold mb-2">CV BATMAN</h3>
+            <div class="star-divider dark my-3">
+              <div class="divider-line"></div>
+              <div class="star-icon">★</div>
+              <div class="divider-line"></div>
+            </div>
+            <img
+              src="./img/CVBatman.png"
+              alt="CV Batman"
+              class="img-fluid mb-4"
+            />
+            <p class="text-muted">
+              Lorem ipsum dolor sit amet consectetur adipisicing elit. Mollum
+              dolore suscipit nihil vero modi soluta nostrum ipsam facere
+              aperiam voluptatum dolor quam.
+            </p>
+            <button class="btn btn-primary">
+              <a
+                href="https://elmatuu05.github.io/C7S-CV-Batman/"
+                class="text-decoration-none"
+                ><i class="fas fa-times me-2"></i>Visitar Sitio</a
+              >
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Modal 3: Súpers -->
+    <div class="modal fade" id="modal3" tabindex="-1">
+      <div class="modal-dialog modal-lg modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-header border-0">
+            <button
+              type="button"
+              class="btn-close"
+              data-bs-dismiss="modal"
+            ></button>
+          </div>
+          <div class="modal-body text-center">
+            <h3 class="fw-bold mb-2">SÚPERS</h3>
+            <div class="star-divider dark my-3">
+              <div class="divider-line"></div>
+              <div class="star-icon">★</div>
+              <div class="divider-line"></div>
+            </div>
+            <img src="./img/super.png" alt="Súpers" class="img-fluid mb-4" />
+            <p class="text-muted">
+              Lorem ipsum dolor sit amet consectetur adipisicing elit. Mollum
+              dolore suscipit nihil vero modi soluta nostrum ipsam facere
+              aperiam voluptatum dolor quam.
+            </p>
+            <button class="btn btn-primary">
+              <a
+                href="https://elmatuu05.github.io/C17S/"
+                class="text-decoration-none"
+                ><i class="fas fa-times me-2"></i>Visitar Sitio</a
+              >
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Modal 4: Pet Shop -->
+    <div class="modal fade" id="modal4" tabindex="-1">
+      <div class="modal-dialog modal-lg modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-header border-0">
+            <button
+              type="button"
+              class="btn-close"
+              data-bs-dismiss="modal"
+            ></button>
+          </div>
+          <div class="modal-body text-center">
+            <h3 class="fw-bold mb-2">PET SHOP</h3>
+            <div class="star-divider dark my-3">
+              <div class="divider-line"></div>
+              <div class="star-icon">★</div>
+              <div class="divider-line"></div>
+            </div>
+            <img
+              src="./img/petshop.jpeg"
+              alt="Pet Shop"
+              class="img-fluid mb-4"
+            />
+            <p class="text-muted">
+              Lorem ipsum dolor sit amet consectetur adipisicing elit. Mollum
+              dolore suscipit nihil vero modi soluta nostrum ipsam facere
+              aperiam voluptatum dolor quam.
+            </p>
+            <button class="btn btn-primary">
+              <a
+                href="https://elmatuu05.github.io/C18S/"
+                class="text-decoration-none"
+                ><i class="fas fa-times me-2"></i>Visitar Sitio</a
+              >
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Modal 5: Pizzería -->
+    <div class="modal fade" id="modal5" tabindex="-1">
+      <div class="modal-dialog modal-lg modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-header border-0">
+            <button
+              type="button"
+              class="btn-close"
+              data-bs-dismiss="modal"
+            ></button>
+          </div>
+          <div class="modal-body text-center">
+            <h3 class="fw-bold mb-2">PIZZERÍA</h3>
+            <div class="star-divider dark my-3">
+              <div class="divider-line"></div>
+              <div class="star-icon">★</div>
+              <div class="divider-line"></div>
+            </div>
+            <img src="./img/piza.jpeg" alt="Pizzería" class="img-fluid mb-4" />
+            <p class="text-muted">
+              Lorem ipsum dolor sit amet consectetur adipisicing elit. Mollum
+              dolore suscipit nihil vero modi soluta nostrum ipsam facere
+              aperiam voluptatum dolor quam.
+            </p>
+            <button class="btn btn-primary">
+              <a
+                href="https://elmatuu05.github.io/C11S/"
+                class="text-decoration-none"
+                ><i class="fas fa-times me-2"></i>Visitar Sitio</a
+              >
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Modal 6: Game Shop -->
+    <div class="modal fade" id="modal6" tabindex="-1">
+      <div class="modal-dialog modal-lg modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-header border-0">
+            <button
+              type="button"
+              class="btn-close"
+              data-bs-dismiss="modal"
+            ></button>
+          </div>
+          <div class="modal-body text-center">
+            <h3 class="fw-bold mb-2">GAME SHOP</h3>
+            <div class="star-divider dark my-3">
+              <div class="divider-line"></div>
+              <div class="star-icon">★</div>
+              <div class="divider-line"></div>
+            </div>
+            <img
+              src="./img/gameshop.jpeg"
+              alt="Game Shop"
+              class="img-fluid mb-4"
+            />
+            <p class="text-muted">
+              Lorem ipsum dolor sit amet consectetur adipisicing elit. Mollum
+              dolore suscipit nihil vero modi soluta nostrum ipsam facere
+              aperiam voluptatum dolor quam.
+            </p>
+            <button class="btn btn-primary">
+              <a
+                href="https://elmatuu05.github.io/C25S/"
+                class="text-decoration-none"
+                ><i class="fas fa-times me-2"></i>Visitar Sitio</a
+              >
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
